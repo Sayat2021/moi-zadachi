@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fffaf1">
+  <meta name="color-scheme" content="light">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Мои задачи">
+  <meta name="description" content="Сразу видно, что сдать сегодня и что уже просрочено. Личный планировщик учёбы на этом устройстве.">
+  <meta name="robots" content="noindex">
+  <title>Мои задачи</title>
+  {{META}}
+  <style>{{CSS}}</style>
+</head>
+<body>
+  <div class="viewport-wrap"><main class="showcase">
+    <aside class="intro" aria-label="Мои задачи на телефоне">
+      <div class="brand"><img src="{{ICON}}" width="58" height="58" alt="">Мои задачи</div>
+      <h1>Сразу видно,<br>что сдать <em>сегодня<svg aria-hidden="true" viewBox="0 0 246 22" preserveAspectRatio="none"><path d="M5 16Q104 -3 241 10" stroke="#FF9D16" stroke-width="7" stroke-linecap="round" fill="none"/></svg></em><br>и что уже<br>просрочено.</h1>
+      <div class="invitation">{{QR}}<div><strong>Откройте на телефоне</strong><p>Наведите камеру на QR-код.<br>Регистрация не нужна.</p></div></div>
+      <div class="desktop-actions">
+        <button class="textbutton" data-act="help" id="guide-button"><span class="help-mark">?</span>Как пользоваться</button>
+        {{DEMO}}
+      </div>
+    </aside>
+    <section class="stage" aria-label="Планировщик">
+      <div class="orb" aria-hidden="true"></div>
+      <div class="device">
+        <div class="glass">
+          <div id="app"></div>
+          <div id="overlay" hidden></div>
+          <div id="toast" hidden></div>
+          <div role="status" class="sr" id="announce"></div>
+        </div>
+      </div>
+    </section>
+  </main></div>
+  <noscript>Для работы списка задач включите JavaScript.</noscript>
+  <template id="art">{{ART}}</template>
+  <script>{{JS}}</script>
+  {{REGISTER}}
+</body>
+</html>
