@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+Desktop.ini
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcresult
+*.ipa
+*.mobileprovision
+*.p12
+*.p8
+*.key
+.env
+.env.*
+node_modules/
+.build/
+
